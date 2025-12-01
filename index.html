@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 هدية عيد ميلاد حسنى 🎉</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== التصميم الأسطوري الجديد ===== */
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(135deg, #ffe6f7, #ffd0f3, #ffb8eb);
+  overflow-x: hidden;
+  color: #fff;
+}
+
+/* ===== خلفية ديناميكية متدرجة مع نجوم ===== */
+.bg-dynamic {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(circle at 50% 50%, #ffb6f1, #ff77d1, #ff3eb0);
+  z-index: -3;
+  animation: shiftBG 40s ease-in-out infinite alternate;
+}
+.star {
+  position: absolute;
+  width: 3px; height: 3px;
+  background: #fff;
+  border-radius: 50%;
+  animation: twinkle 3s infinite ease-in-out;
+}
+@keyframes shiftBG {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+@keyframes twinkle {
+  0%,100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(2); }
+}
+
+/* ===== العنوان المتوهج الأسطوري ===== */
+.title {
+  text-align: center;
+  font-size: 12vw;
+  font-weight: 900;
+  color: #ff1fb8;
+  margin-top: 60px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 25px #ff85d1, 0 0 50px #ff3eb0;
+  animation: titleGlow 2s infinite alternate, titleBounce 2.5s ease infinite;
+}
+@keyframes titleGlow {
+  0% { text-shadow: 0 0 15px #ff85d1, 0 0 30px #ff3eb0; }
+  100% { text-shadow: 0 0 35px #ffb8eb, 0 0 70px #ff4fae; }
+}
+@keyframes titleBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-25px); }
+}
+
+/* ===== بطاقة رسالة أنمي فاخرة ===== */
+.card {
+  width: 90%;
+  max-width: 600px;
+  margin: 30px auto;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 30px;
+  border-radius: 30px;
+  backdrop-filter: blur(25px);
+  box-shadow: 0 0 60px rgba(255,130,230,0.6);
+  text-align: center;
+  animation: cardFade 2s ease;
+}
+.card h2 {
+  font-size: 8vw;
+  margin-bottom: 15px;
+  color: #ffe0f0;
+  font-weight: 900;
+}
+.card p {
+  font-size: 5vw;
+  line-height: 1.7;
+}
+@keyframes cardFade {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ===== معرض صور تفاعلي ===== */
+.gallery {
+  display: flex;
+  overflow-x: auto;
+  padding: 25px;
+  gap: 20px;
+  scroll-snap-type: x mandatory;
+  justify-content: center;
+}
+.gallery img {
+  min-width: 65vw;
+  max-width: 220px;
+  border-radius: 25px;
+  border: 4px solid rgba(255,180,230,0.7);
+  box-shadow: 0 0 40px rgba(255,120,230,0.7);
+  scroll-snap-align: center;
+  opacity: 0;
+  animation: imgPop 1.8s forwards;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.gallery img:hover {
+  transform: scale(1.2) rotate(-3deg);
+  box-shadow: 0 0 70px rgba(255,200,255,1);
+}
+@keyframes imgPop {
+  from { opacity: 0; transform: scale(0.8) rotate(-2deg); }
+  to { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+/* ===== مفرقعات أكثر ديناميكية ===== */
+.firework {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(circle, #fff, #ff7ddb, #ff1fb8);
+  border-radius: 50%;
+  animation: explode 1.5s linear infinite;
+  opacity: 0.8;
+}
+@keyframes explode {
+  0% { transform: scale(0) translate(0,0); opacity: 1; }
+  60% { transform: scale(2) translate(-50px,-50px); opacity: 0.9; }
+  100% { transform: scale(0) translate(0,0); opacity: 0; }
+}
+
+/* ===== الفوتر ===== */
+footer {
+  text-align: center;
+  font-size: 5vw;
+  margin: 40px 0;
+  opacity: 0.9;
+}
+
+/* ===== تجاوب الهاتف ===== */
+@media (max-width: 600px) {
+  .title { font-size: 14vw; }
+  .card h2 { font-size: 9vw; }
+  .card p { font-size: 6vw; }
+  .gallery img { min-width: 70vw; max-width: 180px; }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-dynamic"></div>
+<div class="star" style="top:10%; left:20%; animation-delay:0s"></div>
+<div class="star" style="top:30%; left:70%; animation-delay:1s"></div>
+<div class="star" style="top:50%; left:40%; animation-delay:0.5s"></div>
+<div class="star" style="top:80%; left:60%; animation-delay:1.3s"></div>
+<div class="star" style="top:20%; left:85%; animation-delay:0.8s"></div>
+
+<h1 class="title">🎉 عيد ميلاد سعيد حسنى! 🎉</h1>
+
+<div class="card">
+  <h2>إلى صديقتي حسنى 💖</h2>
+  <p>
+    من نورة… لأنكِ نجمة تلمع في أيامي! 🌟<br>
+    أتمنى لكِ عيدًا مليئًا بالفرح، الحب، واللحظات الجميلة    ✨💞
+  </p>
+</div>
+
+<div class="gallery">
+  <img src="1.jpg" />
+  <img src="2.jpg" />
+  <img src="3.jpg" />
+  <img src="4.jpg" />
+  <img src="5.jpg" />
+  <img src="6.jpg" />
+  <img src="7.jpg" />
+  <img src="8.jpg" />
+</div>
+
+<footer>🌸 مُهداة بكل حب من نورة إلى حسنى 🌸</footer>
+
+</body>
+</html>
